@@ -1,6 +1,3 @@
-
------
-
 **凌玻の奇妙Mod Wiki**
 
 
@@ -9,7 +6,4 @@
 [Modrinth](https://modrinth.com/mod/lingbos-sussy-mod)
 
 
-_上次编辑于 2024/8/9 • [编辑历史](./_History)_
-
-
-`:)`
+_Hi! • [编辑历史](./_history)_

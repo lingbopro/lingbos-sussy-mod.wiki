@@ -13,5 +13,7 @@
   - [硬币](./Item_coin)
   - [不喜欢](./Item_dislike)
   - [点赞](./Item_like)
+- [附魔](./Enchantment)
+  - [搭方块](./Enchantment_build_up_blocks)
 
 _此Wiki仍需完善。欢迎提出问题和贡献。_
